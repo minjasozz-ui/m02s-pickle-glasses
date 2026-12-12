@@ -1,0 +1,3 @@
+-dontwarn com.oudmon.**
+-keep class com.oudmon.** { *; }
+-keep class com.glasses.** { *; }

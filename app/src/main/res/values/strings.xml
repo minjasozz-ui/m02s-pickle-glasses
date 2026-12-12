@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">M02S 피클</string>
+    <string name="talk_button">🎤 말로 묻기</string>
+    <string name="test_photo">최근 안경 사진으로 시험</string>
+    <string name="service_on">자동 감지 켜기</string>
+    <string name="section_mode">모드</string>
+    <string name="mode_osaka">오사카 번역 — 메뉴판·간판·약국 설명을 한국어로 요약</string>
+    <string name="mode_assistant">일상 비서 — 피클처럼 편하게 안내</string>
+    <string name="section_api">Gemini API</string>
+    <string name="hint_api_key">API 키 (aistudio.google.com/apikey)</string>
+    <string name="hint_model">모델 (기본 gemini-2.5-flash)</string>
+    <string name="hint_api_note">키는 이 폰의 암호화된 저장소에만 보관되고, 구글 API 로만 전송됩니다.</string>
+    <string name="section_voice">음성</string>
+    <string name="switch_watch">안경 앱이 저장한 새 사진 자동 분석</string>
+    <string name="switch_speak">답변을 안경 스피커로 읽기</string>
+    <string name="switch_continuous">답변 뒤 이어서 듣기(연속 대화)</string>
+    <string name="save">저장</string>
+    <string name="section_history">최근 기록</string>
+    <string name="clear_history">기록 지우기</string>
+</resources>

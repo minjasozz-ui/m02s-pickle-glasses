@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 안경 두 렌즈 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M26,46m-12,0a12,12 0 1,0 24,0a12,12 0 1,0 -24,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M82,46m-12,0a12,12 0 1,0 24,0a12,12 0 1,0 -24,0" />
+    <!-- 브리지 -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:pathData="M38,46 L70,46" />
+    <!-- 다리 -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:pathData="M14,44 L8,40" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:pathData="M94,44 L100,40" />
+    <!-- 말풍선 점 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,68m-3,0a3,3 0 1,0 6,0a3,3 0 1,0 -6,0" />
+</vector>

@@ -1,0 +1,17 @@
+# Gradle / Android
+.gradle/
+build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# 빌드 산출물(APK 는 GitHub Actions 아티팩트로 받는다)
+dist/
+*.hprof
+hs_err_pid*.log
